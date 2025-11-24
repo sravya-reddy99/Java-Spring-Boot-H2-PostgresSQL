@@ -1,0 +1,20 @@
+{
+    "runs": [   
+        {
+            "id": 1,
+            "title": "Morning Run",
+            "startedOn": "2024-06-01T06:30:00",
+            "endedOn": "2024-06-01T07:15:00",
+            "miles": 5,
+            "location": "OUTDOOR"
+        },
+        {
+            "id": 2,
+            "title": "Evening Jog",
+            "startedOn": "2024-06-02T18:00:00",
+            "endedOn": "2024-06-02T18:45:00",
+            "miles": 3,
+            "location": "INDOOR"
+        }
+    ]
+}
